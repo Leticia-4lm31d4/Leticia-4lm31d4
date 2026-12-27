@@ -92,7 +92,7 @@ Copilot · ChatGPT · Claude
 
 ### Learning & security interests
 
-I'm currently studying **cybersecurity through Harvard's CS50**. My interests include **Cybersecurity, Information Security, Computer Networks, and Systems Security**.
+My interests include **Cybersecurity, Information Security, Computer Networks, and Systems Security**.
 
 My goal is to deepen my technical knowledge and pursue a **master's degree in Cybersecurity**.
 
