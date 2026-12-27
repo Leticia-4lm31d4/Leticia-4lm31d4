@@ -4,7 +4,7 @@
 
 **Software development · Data processing · Cybersecurity interests**
 
-I'm a Computer Science graduate from **UFSCar**, working in software development at **Alvarez & Marsal**. My experience spans ETL, data processing, automation, and cloud services.
+I'm a Computer Science graduate from **Federal University of São Carlos**, working in software development at **Alvarez & Marsal**. My experience spans ETL, data processing, automation, and cloud services.
 
 I'm also building my knowledge of cybersecurity, with an interest in how networks and systems are secured.
 
@@ -20,7 +20,7 @@ I'm also building my knowledge of cybersecurity, with an interest in how network
 ### Experience & background
 
 - **Alvarez & Marsal:** two years as a software development intern, followed by my current full-time role. My work includes software development, data workflows, and automation.
-- **UFSCar:** degree in Computer Science, with previous undergraduate research experience in **Information Retrieval**.
+- **Federal University of São Carlos:** degree in Computer Science, with previous undergraduate research experience in **Information Retrieval**.
 
 ### Technical toolkit
 
